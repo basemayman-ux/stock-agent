@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02T13:51:10+00:00",
- "updated_dubai": "Wed 02 Dec, 17:51",
+ "updated_utc": "2026-12-02T14:01:39+00:00",
+ "updated_dubai": "Wed 02 Dec, 18:01",
  "market": {
   "phase": "pre-market",
   "open": false,
@@ -13,11 +13,11 @@
    "blocks": [
     "market pre-market"
    ],
-   "price": 154.5,
-   "bid": 154.48,
-   "ask": 154.53,
-   "spread": 0.05,
-   "spread_pct": 0.032,
+   "price": 154.55,
+   "bid": 154.5,
+   "ask": 154.6,
+   "spread": 0.1,
+   "spread_pct": 0.065,
    "trend": "NEUTRAL",
    "vwap": 157.43,
    "rsi7": 31.0,
@@ -151,13 +151,14 @@
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market"
+    "market pre-market",
+    "spread too wide (0.12%)"
    ],
-   "price": 264.86,
-   "bid": 264.71,
-   "ask": 265.0,
-   "spread": 0.29,
-   "spread_pct": 0.109,
+   "price": 266.04,
+   "bid": 265.88,
+   "ask": 266.2,
+   "spread": 0.32,
+   "spread_pct": 0.12,
    "trend": "UP",
    "vwap": 258.38,
    "rsi7": 84.0,
@@ -285,7 +286,7 @@
    },
    "direction": "LONG",
    "score": 70,
-   "plan_issue": "stop too wide (7.0 ATR)"
+   "plan_issue": "stop too wide (8.9 ATR)"
   },
   {
    "sym": "TSLA",
@@ -293,11 +294,11 @@
    "blocks": [
     "market pre-market"
    ],
-   "price": 421.25,
-   "bid": 421.0,
-   "ask": 421.5,
-   "spread": 0.5,
-   "spread_pct": 0.119,
+   "price": 421.73,
+   "bid": 421.66,
+   "ask": 421.8,
+   "spread": 0.14,
+   "spread_pct": 0.033,
    "trend": "UP",
    "vwap": 421.35,
    "rsi7": 73.0,
@@ -424,8 +425,7 @@
     ]
    },
    "direction": "LONG",
-   "score": 70,
-   "plan_issue": "stop too wide (4.4 ATR)"
+   "score": 70
   },
   {
    "sym": "MSFT",
@@ -433,11 +433,11 @@
    "blocks": [
     "market pre-market"
    ],
-   "price": 478.06,
+   "price": 478.2,
    "bid": 477.94,
-   "ask": 478.19,
-   "spread": 0.25,
-   "spread_pct": 0.052,
+   "ask": 478.46,
+   "spread": 0.52,
+   "spread_pct": 0.109,
    "trend": "DOWN",
    "vwap": 476.9,
    "rsi7": 32.0,
@@ -563,7 +563,8 @@
     ]
    },
    "direction": "SHORT",
-   "score": 80
+   "score": 80,
+   "plan_issue": "stop too wide (5.1 ATR)"
   },
   {
    "sym": "META",
@@ -571,11 +572,11 @@
    "blocks": [
     "market pre-market"
    ],
-   "price": 650.36,
-   "bid": 650.0,
-   "ask": 650.71,
-   "spread": 0.71,
-   "spread_pct": 0.109,
+   "price": 652.28,
+   "bid": 652.1,
+   "ask": 652.45,
+   "spread": 0.35,
+   "spread_pct": 0.054,
    "trend": "UP",
    "vwap": 647.56,
    "rsi7": 32.0,
@@ -703,7 +704,7 @@
    },
    "direction": "LONG",
    "score": 70,
-   "plan_issue": "stop too wide (4.8 ATR)"
+   "plan_issue": "stop too wide (4.6 ATR)"
   }
  ],
  "errors": [],
