@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04T13:10:54+00:00",
- "updated_dubai": "Fri 04 Dec, 17:10",
+ "updated_utc": "2026-12-04T13:21:02+00:00",
+ "updated_dubai": "Fri 04 Dec, 17:21",
  "market": {
   "phase": "pre-market",
   "open": false,
@@ -12,13 +12,14 @@
    "status": "NO TRADE",
    "blocks": [
     "market pre-market",
-    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET"
+    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET",
+    "no live eToro price"
    ],
-   "price": 143.81,
-   "bid": 143.77,
-   "ask": 143.84,
-   "spread": 0.07,
-   "spread_pct": 0.049,
+   "price": 150.62,
+   "bid": 150.62,
+   "ask": 150.62,
+   "spread": 0.0,
+   "spread_pct": 0.0,
    "trend": "DOWN",
    "vwap": 149.64,
    "rsi7": 76.0,
@@ -152,13 +153,13 @@
    "blocks": [
     "market pre-market",
     "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET",
-    "spread too wide (0.19%)"
+    "no live eToro price"
    ],
-   "price": 256.72,
-   "bid": 256.48,
-   "ask": 256.96,
-   "spread": 0.48,
-   "spread_pct": 0.187,
+   "price": 258.75,
+   "bid": 258.75,
+   "ask": 258.75,
+   "spread": 0.0,
+   "spread_pct": 0.0,
    "trend": "UP",
    "vwap": 258.42,
    "rsi7": 53.0,
@@ -283,21 +284,21 @@
     ]
    },
    "direction": "LONG",
-   "score": 55,
-   "plan_issue": "stop too wide (9.6 ATR)"
+   "score": 55
   },
   {
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
     "market pre-market",
-    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET"
+    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET",
+    "no live eToro price"
    ],
-   "price": 419.45,
-   "bid": 419.23,
-   "ask": 419.66,
-   "spread": 0.43,
-   "spread_pct": 0.102,
+   "price": 424.61,
+   "bid": 424.61,
+   "ask": 424.61,
+   "spread": 0.0,
+   "spread_pct": 0.0,
    "trend": "UP",
    "vwap": 425.35,
    "rsi7": 47.0,
@@ -422,21 +423,21 @@
     ]
    },
    "direction": "SHORT",
-   "score": 50,
-   "plan_issue": "stop too wide (7.7 ATR)"
+   "score": 50
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
     "market pre-market",
-    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET"
+    "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET",
+    "no live eToro price"
    ],
-   "price": 455.41,
-   "bid": 455.37,
-   "ask": 455.45,
-   "spread": 0.08,
-   "spread_pct": 0.018,
+   "price": 466.98,
+   "bid": 466.98,
+   "ask": 466.98,
+   "spread": 0.0,
+   "spread_pct": 0.0,
    "trend": "DOWN",
    "vwap": 467.59,
    "rsi7": 47.0,
@@ -563,8 +564,7 @@
     ]
    },
    "direction": "SHORT",
-   "score": 72,
-   "plan_issue": "stop too wide (18.4 ATR)"
+   "score": 72
   },
   {
    "sym": "META",
@@ -572,13 +572,13 @@
    "blocks": [
     "market pre-market",
     "Average Hourly Earnings m/m released pre-market; waiting until 10:00 ET",
-    "spread too wide (0.18%)"
+    "no live eToro price"
    ],
-   "price": 627.27,
-   "bid": 626.7,
-   "ask": 627.84,
-   "spread": 1.14,
-   "spread_pct": 0.182,
+   "price": 627.22,
+   "bid": 627.22,
+   "ask": 627.22,
+   "spread": 0.0,
+   "spread_pct": 0.0,
    "trend": "UP",
    "vwap": 630.47,
    "rsi7": 25.0,
@@ -706,10 +706,12 @@
    },
    "direction": "SHORT",
    "score": 42,
-   "plan_issue": "stop too wide (7.8 ATR)"
+   "plan_issue": "stop too wide (3.2 ATR)"
   }
  ],
- "errors": [],
+ "errors": [
+  "live prices: eToro /instruments/rates: HTTP 401 {\"errorCode\":\"Unauthorized\",\"errorMessage\":\"Unauthorized\"}"
+ ],
  "autotrade": {
   "mode": "demo",
   "open": [],
