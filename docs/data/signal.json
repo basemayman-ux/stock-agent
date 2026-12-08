@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08T20:01:30+00:00",
- "updated_dubai": "Wed 09 Dec, 00:01",
+ "updated_utc": "2026-12-08T20:05:53+00:00",
+ "updated_dubai": "Wed 09 Dec, 00:05",
  "market": {
   "phase": "open",
   "open": true,
@@ -11,19 +11,18 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [],
-   "price": 130.25,
-   "bid": 130.24,
-   "ask": 130.26,
-   "spread": 0.02,
-   "spread_pct": 0.015,
+   "price": 130.44,
+   "bid": 130.44,
+   "ask": 130.45,
+   "spread": 0.01,
+   "spread_pct": 0.008,
    "trend": "DOWN",
-   "vwap": 130.63,
-   "rsi7": 39.0,
-   "atr": 0.565,
-   "day_change": -0.5,
-   "bar_utc": "2026-12-08T19:55:00+00:00",
+   "vwap": 130.62,
+   "rsi7": 42.0,
+   "atr": 0.548,
+   "day_change": -0.42,
+   "bar_utc": "2026-12-08T20:00:00+00:00",
    "spark": [
-    129.4,
     129.89,
     130.31,
     130.26,
@@ -100,7 +99,8 @@
     130.75,
     130.53,
     130.66,
-    130.18
+    130.18,
+    130.29
    ],
    "next_earnings": "2027-02-24",
    "gap_pct": -0.13,
@@ -118,9 +118,8 @@
     },
     "notes": [
      "1h trend DOWN",
-     "swept 129.11 and reclaimed it",
-     "volume 0.7\u00d7 normal",
-     "last bar not in trade direction"
+     "swept 129.20 and reclaimed it",
+     "volume 0.8\u00d7 normal"
     ]
    },
    "short": {
@@ -137,7 +136,8 @@
     },
     "notes": [
      "1h trend DOWN",
-     "volume 0.7\u00d7 normal"
+     "volume 0.8\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "SHORT",
@@ -149,19 +149,18 @@
    "blocks": [
     "already had a signal today"
    ],
-   "price": 260.4,
-   "bid": 260.39,
-   "ask": 260.41,
-   "spread": 0.02,
-   "spread_pct": 0.008,
+   "price": 260.68,
+   "bid": 260.66,
+   "ask": 260.69,
+   "spread": 0.03,
+   "spread_pct": 0.012,
    "trend": "UP",
-   "vwap": 258.89,
-   "rsi7": 64.0,
-   "atr": 0.415,
-   "day_change": 1.97,
-   "bar_utc": "2026-12-08T19:55:00+00:00",
+   "vwap": 258.91,
+   "rsi7": 70.0,
+   "atr": 0.409,
+   "day_change": 2.1,
+   "bar_utc": "2026-12-08T20:00:00+00:00",
    "spark": [
-    254.72,
     254.92,
     255.06,
     254.95,
@@ -238,19 +237,20 @@
     259.47,
     259.97,
     260.43,
-    260.32
+    260.32,
+    260.65
    ],
    "next_earnings": "2027-02-04",
    "gap_pct": 0.54,
    "long": {
-    "score": 52,
+    "score": 58,
     "parts": {
      "trend": 20,
      "structure": 7,
      "sweep": 0,
      "momentum": 15,
      "vwap": 0,
-     "volume": 0,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
@@ -258,49 +258,49 @@
      "1h trend UP",
      "broke the last swing high",
      "too far from VWAP (chasing)",
-     "volume 0.9\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 1.3\u00d7 normal"
     ]
    },
    "short": {
-    "score": 18,
+    "score": 24,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
      "momentum": 0,
      "vwap": 0,
-     "volume": 0,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 0.9\u00d7 normal"
+     "volume 1.3\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 52
+   "score": 58,
+   "plan_issue": "stop too wide (3.7 ATR)"
   },
   {
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "already had a signal today"
+    "daily loss stop (2.1R lost today)"
    ],
-   "price": 361.34,
-   "bid": 361.32,
-   "ask": 361.36,
-   "spread": 0.04,
-   "spread_pct": 0.011,
+   "price": 362.84,
+   "bid": 362.79,
+   "ask": 362.88,
+   "spread": 0.09,
+   "spread_pct": 0.025,
    "trend": "DOWN",
-   "vwap": 357.79,
-   "rsi7": 57.0,
-   "atr": 0.864,
-   "day_change": -1.87,
-   "bar_utc": "2026-12-08T19:55:00+00:00",
+   "vwap": 357.89,
+   "rsi7": 76.0,
+   "atr": 0.946,
+   "day_change": -1.37,
+   "bar_utc": "2026-12-08T20:00:00+00:00",
    "spark": [
-    367.83,
     368.6,
     369.2,
     369.76,
@@ -377,66 +377,70 @@
     361.19,
     361.94,
     361.61,
-    361.12
+    361.12,
+    362.96
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -2.35,
    "long": {
-    "score": 25,
+    "score": 42,
     "parts": {
      "trend": 0,
-     "structure": 8,
+     "structure": 15,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
+     "broke the last swing high",
      "too far from VWAP (chasing)",
-     "volume 0.5\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 1.8\u00d7 normal"
     ]
    },
    "short": {
-    "score": 30,
+    "score": 40,
     "parts": {
      "trend": 20,
      "structure": 0,
      "sweep": 0,
      "momentum": 0,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "volume 0.5\u00d7 normal"
+     "volume 1.8\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
-   "direction": "SHORT",
-   "score": 30
+   "direction": "LONG",
+   "score": 42,
+   "plan_issue": "stop too wide (3.1 ATR)"
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
-   "blocks": [],
-   "price": 477.16,
-   "bid": 477.15,
-   "ask": 477.18,
-   "spread": 0.03,
-   "spread_pct": 0.006,
+   "blocks": [
+    "daily loss stop (2.1R lost today)"
+   ],
+   "price": 477.42,
+   "bid": 477.4,
+   "ask": 477.45,
+   "spread": 0.05,
+   "spread_pct": 0.01,
    "trend": "NEUTRAL",
-   "vwap": 471.25,
-   "rsi7": 78.0,
-   "atr": 0.783,
-   "day_change": 4.03,
-   "bar_utc": "2026-12-08T19:55:00+00:00",
+   "vwap": 471.34,
+   "rsi7": 80.0,
+   "atr": 0.771,
+   "day_change": 4.11,
+   "bar_utc": "2026-12-08T20:00:00+00:00",
    "spark": [
-    453.5,
     453.32,
     453.81,
     454.61,
@@ -513,19 +517,20 @@
     476.65,
     477.28,
     477.27,
-    477.1
+    477.1,
+    477.46
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 0.46,
    "long": {
-    "score": 32,
+    "score": 38,
     "parts": {
      "trend": 0,
      "structure": 15,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 0,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
@@ -533,48 +538,49 @@
      "1h trend NEUTRAL",
      "broke the last swing high",
      "too far from VWAP (chasing)",
-     "volume 1.1\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 1.3\u00d7 normal"
     ]
    },
    "short": {
-    "score": 10,
+    "score": 16,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 0,
      "momentum": 0,
      "vwap": 0,
-     "volume": 0,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
-     "volume 1.1\u00d7 normal"
+     "volume 1.3\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 32,
-   "plan_issue": "stop too wide (3.4 ATR)"
+   "score": 38,
+   "plan_issue": "stop too wide (3.2 ATR)"
   },
   {
    "sym": "META",
-   "status": "WATCH",
-   "blocks": [],
-   "price": 663.69,
-   "bid": 663.63,
-   "ask": 663.76,
-   "spread": 0.13,
-   "spread_pct": 0.02,
+   "status": "NO TRADE",
+   "blocks": [
+    "daily loss stop (2.1R lost today)"
+   ],
+   "price": 663.63,
+   "bid": 663.55,
+   "ask": 663.72,
+   "spread": 0.17,
+   "spread_pct": 0.026,
    "trend": "UP",
-   "vwap": 662.51,
-   "rsi7": 56.0,
-   "atr": 1.565,
-   "day_change": 1.98,
-   "bar_utc": "2026-12-08T19:55:00+00:00",
+   "vwap": 662.52,
+   "rsi7": 49.0,
+   "atr": 1.569,
+   "day_change": 1.86,
+   "bar_utc": "2026-12-08T20:00:00+00:00",
    "spark": [
-    651.2,
     651.53,
     651.24,
     651.4,
@@ -651,17 +657,18 @@
     660.2,
     661.48,
     663.25,
-    663.44
+    663.44,
+    662.63
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 1.35,
    "long": {
-    "score": 75,
+    "score": 60,
     "parts": {
      "trend": 20,
      "structure": 0,
      "sweep": 15,
-     "momentum": 15,
+     "momentum": 0,
      "vwap": 15,
      "volume": 0,
      "volatility": 5,
@@ -669,8 +676,9 @@
     },
     "notes": [
      "1h trend UP",
-     "swept 659.40 and reclaimed it",
-     "volume 0.7\u00d7 normal"
+     "swept 659.45 and reclaimed it",
+     "volume 0.9\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
@@ -687,12 +695,11 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.9\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 75,
+   "score": 60,
    "plan_issue": "stop too wide (3.1 ATR)"
   }
  ],
@@ -701,18 +708,18 @@
   "mode": "demo",
   "open": [],
   "today_trades": 2,
-  "today_r": -2.06,
+  "today_r": -2.08,
   "total_trades": 47,
-  "total_r": 0.31
+  "total_r": 0.29
  },
  "stats": {
   "all_time": {
    "all": {
-    "trades": 58,
+    "trades": 59,
     "wins": 29,
-    "win_rate": 50,
-    "net_r": 8.95,
-    "avg_r": 0.154
+    "win_rate": 49,
+    "net_r": 7.92,
+    "avg_r": 0.134
    },
    "NVDA": {
     "trades": 9,
@@ -729,11 +736,11 @@
     "avg_r": 0.348
    },
    "TSLA": {
-    "trades": 10,
+    "trades": 11,
     "wins": 3,
-    "win_rate": 30,
-    "net_r": -0.01,
-    "avg_r": -0.001
+    "win_rate": 27,
+    "net_r": -1.03,
+    "avg_r": -0.094
    },
    "MSFT": {
     "trades": 12,
@@ -752,11 +759,11 @@
   },
   "last_14_days": {
    "all": {
-    "trades": 18,
+    "trades": 19,
     "wins": 5,
-    "win_rate": 28,
-    "net_r": -2.9,
-    "avg_r": -0.161
+    "win_rate": 26,
+    "net_r": -3.93,
+    "avg_r": -0.207
    },
    "NVDA": {
     "trades": 3,
@@ -773,11 +780,11 @@
     "avg_r": -1.033
    },
    "TSLA": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "win_rate": 50,
-    "net_r": 0.94,
-    "avg_r": 0.471
+    "win_rate": 33,
+    "net_r": -0.08,
+    "avg_r": -0.027
    },
    "MSFT": {
     "trades": 4,
@@ -816,9 +823,9 @@
    "entry": 356.2,
    "sl": 362.36,
    "tp": 350.04,
-   "status": "open",
-   "result": null,
-   "r": null
+   "status": "closed",
+   "result": "stop",
+   "r": -1.025
   },
   {
    "sym": "NVDA",
