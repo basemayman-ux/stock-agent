@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09T19:31:23+00:00",
- "updated_dubai": "Wed 09 Dec, 23:31",
+ "updated_utc": "2026-12-09T19:41:02+00:00",
+ "updated_dubai": "Wed 09 Dec, 23:41",
  "market": {
   "phase": "open",
   "open": true,
@@ -14,20 +14,18 @@
     "Federal Funds Rate today: no new trades from 30 min before until the close",
     "already had a signal today"
    ],
-   "price": 130.36,
-   "bid": 130.35,
-   "ask": 130.37,
+   "price": 131.71,
+   "bid": 131.7,
+   "ask": 131.72,
    "spread": 0.02,
    "spread_pct": 0.015,
    "trend": "DOWN",
-   "vwap": 132.34,
-   "rsi7": 13.0,
-   "atr": 0.496,
-   "day_change": 0.39,
-   "bar_utc": "2026-12-09T19:25:00+00:00",
+   "vwap": 132.3,
+   "rsi7": 53.0,
+   "atr": 0.575,
+   "day_change": 1.26,
+   "bar_utc": "2026-12-09T19:35:00+00:00",
    "spark": [
-    129.41,
-    130.49,
     130.75,
     130.53,
     130.66,
@@ -103,50 +101,51 @@
     130.92,
     130.91,
     130.74,
-    130.4
+    130.4,
+    131.03,
+    131.53
    ],
    "next_earnings": "2027-02-24",
    "gap_pct": 0.15,
    "long": {
-    "score": 10,
+    "score": 39,
     "parts": {
      "trend": 0,
      "structure": 0,
-     "sweep": 0,
-     "momentum": 0,
+     "sweep": 15,
+     "momentum": 8,
      "vwap": 0,
-     "volume": 0,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "volume 1.0\u00d7 normal",
-     "last bar not in trade direction"
+     "swept 130.66 and reclaimed it",
+     "volume 1.5\u00d7 normal"
     ]
    },
    "short": {
-    "score": 60,
+    "score": 73,
     "parts": {
      "trend": 20,
      "structure": 15,
      "sweep": 0,
-     "momentum": 15,
-     "vwap": 0,
-     "volume": 0,
+     "momentum": 7,
+     "vwap": 15,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
      "broke the last swing low",
-     "too far from VWAP (chasing)",
-     "volume 1.0\u00d7 normal"
+     "volume 1.5\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "SHORT",
-   "score": 60,
-   "plan_issue": "stop too wide (3.9 ATR)"
+   "score": 73
   },
   {
    "sym": "AMZN",
@@ -154,20 +153,18 @@
    "blocks": [
     "Federal Funds Rate today: no new trades from 30 min before until the close"
    ],
-   "price": 254.94,
-   "bid": 254.91,
-   "ask": 254.98,
-   "spread": 0.07,
-   "spread_pct": 0.027,
+   "price": 256.27,
+   "bid": 256.21,
+   "ask": 256.33,
+   "spread": 0.12,
+   "spread_pct": 0.047,
    "trend": "UP",
-   "vwap": 258.39,
-   "rsi7": 5.0,
-   "atr": 0.582,
-   "day_change": -1.63,
-   "bar_utc": "2026-12-09T19:25:00+00:00",
+   "vwap": 258.17,
+   "rsi7": 41.0,
+   "atr": 0.711,
+   "day_change": -1.28,
+   "bar_utc": "2026-12-09T19:35:00+00:00",
    "spark": [
-    259.4,
-    259.68,
     259.47,
     259.97,
     260.43,
@@ -243,50 +240,52 @@
     255.58,
     255.14,
     255.13,
-    255.04
+    255.04,
+    255.37,
+    255.96
    ],
    "next_earnings": "2027-02-04",
    "gap_pct": 0.47,
    "long": {
-    "score": 38,
+    "score": 55,
     "parts": {
      "trend": 20,
-     "structure": 8,
-     "sweep": 0,
+     "structure": 0,
+     "sweep": 15,
      "momentum": 0,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.0\u00d7 normal",
-     "last bar not in trade direction"
+     "swept 255.65 and reclaimed it",
+     "volume 3.5\u00d7 normal"
     ]
    },
    "short": {
-    "score": 40,
+    "score": 35,
     "parts": {
      "trend": 0,
-     "structure": 15,
+     "structure": 8,
      "sweep": 0,
-     "momentum": 15,
+     "momentum": 7,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "broke the last swing low",
      "too far from VWAP (chasing)",
-     "volume 1.0\u00d7 normal"
+     "volume 3.5\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
-   "direction": "SHORT",
-   "score": 40,
-   "plan_issue": "stop too wide (4.2 ATR)"
+   "direction": "LONG",
+   "score": 55,
+   "plan_issue": "stop too wide (3.3 ATR)"
   },
   {
    "sym": "TSLA",
@@ -294,20 +293,18 @@
    "blocks": [
     "Federal Funds Rate today: no new trades from 30 min before until the close"
    ],
-   "price": 352.07,
-   "bid": 352.01,
-   "ask": 352.13,
-   "spread": 0.12,
-   "spread_pct": 0.034,
+   "price": 354.32,
+   "bid": 354.18,
+   "ask": 354.46,
+   "spread": 0.28,
+   "spread_pct": 0.079,
    "trend": "DOWN",
-   "vwap": 356.6,
-   "rsi7": 19.0,
-   "atr": 0.869,
-   "day_change": -3.56,
-   "bar_utc": "2026-12-09T19:25:00+00:00",
+   "vwap": 356.44,
+   "rsi7": 56.0,
+   "atr": 1.085,
+   "day_change": -2.97,
+   "bar_utc": "2026-12-09T19:35:00+00:00",
    "spark": [
-    360.75,
-    361.09,
     361.19,
     361.94,
     361.61,
@@ -383,50 +380,50 @@
     352.25,
     351.57,
     351.93,
-    351.65
+    351.65,
+    352.73,
+    353.82
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -1.25,
    "long": {
-    "score": 10,
+    "score": 43,
     "parts": {
      "trend": 0,
      "structure": 0,
-     "sweep": 0,
-     "momentum": 0,
+     "sweep": 15,
+     "momentum": 8,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "volume 0.9\u00d7 normal",
-     "last bar not in trade direction"
+     "swept 351.96 and reclaimed it",
+     "volume 1.9\u00d7 normal"
     ]
    },
    "short": {
-    "score": 44,
+    "score": 55,
     "parts": {
      "trend": 20,
-     "structure": 7,
+     "structure": 0,
      "sweep": 0,
      "momentum": 7,
-     "vwap": 0,
-     "volume": 0,
+     "vwap": 8,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "broke the last swing low",
-     "too far from VWAP (chasing)",
-     "volume 0.9\u00d7 normal"
+     "volume 1.9\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "SHORT",
-   "score": 44,
-   "plan_issue": "stop too wide (3.8 ATR)"
+   "score": 55
   },
   {
    "sym": "MSFT",
@@ -434,20 +431,18 @@
    "blocks": [
     "Federal Funds Rate today: no new trades from 30 min before until the close"
    ],
-   "price": 454.1,
-   "bid": 454.04,
-   "ask": 454.15,
+   "price": 456.39,
+   "bid": 456.34,
+   "ask": 456.45,
    "spread": 0.11,
    "spread_pct": 0.024,
    "trend": "DOWN",
-   "vwap": 460.83,
-   "rsi7": 16.0,
-   "atr": 0.916,
-   "day_change": -4.77,
-   "bar_utc": "2026-12-09T19:25:00+00:00",
+   "vwap": 460.6,
+   "rsi7": 46.0,
+   "atr": 1.076,
+   "day_change": -4.43,
+   "bar_utc": "2026-12-09T19:35:00+00:00",
    "spark": [
-    475.31,
-    476.1,
     476.65,
     477.28,
     477.27,
@@ -523,36 +518,39 @@
     455.13,
     454.21,
     454.1,
-    454.31
+    454.31,
+    455.04,
+    455.94
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -2.32,
    "long": {
-    "score": 10,
+    "score": 35,
     "parts": {
      "trend": 0,
      "structure": 0,
-     "sweep": 0,
+     "sweep": 15,
      "momentum": 0,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "volume 1.1\u00d7 normal"
+     "swept 455.74 and reclaimed it",
+     "volume 1.6\u00d7 normal"
     ]
    },
    "short": {
-    "score": 52,
+    "score": 62,
     "parts": {
      "trend": 20,
      "structure": 15,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
@@ -560,34 +558,32 @@
      "1h trend DOWN",
      "broke the last swing low",
      "too far from VWAP (chasing)",
-     "volume 1.1\u00d7 normal",
+     "volume 1.6\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "direction": "SHORT",
-   "score": 52,
-   "plan_issue": "stop too wide (5.1 ATR)"
+   "score": 62
   },
   {
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "Federal Funds Rate today: no new trades from 30 min before until the close"
+    "Federal Funds Rate today: no new trades from 30 min before until the close",
+    "spread too wide (0.12%)"
    ],
-   "price": 643.79,
-   "bid": 643.52,
-   "ask": 644.06,
-   "spread": 0.54,
-   "spread_pct": 0.084,
+   "price": 649.41,
+   "bid": 649.01,
+   "ask": 649.81,
+   "spread": 0.8,
+   "spread_pct": 0.123,
    "trend": "UP",
-   "vwap": 651.38,
-   "rsi7": 37.0,
-   "atr": 1.745,
-   "day_change": -2.62,
-   "bar_utc": "2026-12-09T19:25:00+00:00",
+   "vwap": 651.15,
+   "rsi7": 66.0,
+   "atr": 2.112,
+   "day_change": -1.74,
+   "bar_utc": "2026-12-09T19:35:00+00:00",
    "spark": [
-    659.46,
-    660.95,
     660.2,
     661.48,
     663.25,
@@ -663,50 +659,51 @@
     641.35,
     640.78,
     642.84,
-    643.08
+    643.08,
+    645.75,
+    648.9
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 0.14,
    "long": {
-    "score": 30,
+    "score": 63,
     "parts": {
      "trend": 20,
      "structure": 0,
-     "sweep": 0,
-     "momentum": 0,
+     "sweep": 15,
+     "momentum": 8,
      "vwap": 0,
-     "volume": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.1\u00d7 normal"
+     "swept 643.55 and reclaimed it",
+     "volume 2.3\u00d7 normal"
     ]
    },
    "short": {
-    "score": 32,
+    "score": 36,
     "parts": {
      "trend": 0,
-     "structure": 15,
+     "structure": 8,
      "sweep": 0,
-     "momentum": 7,
-     "vwap": 0,
-     "volume": 0,
+     "momentum": 0,
+     "vwap": 8,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "broke the last swing low",
-     "too far from VWAP (chasing)",
-     "volume 1.1\u00d7 normal",
+     "volume 2.3\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
-   "direction": "SHORT",
-   "score": 32,
-   "plan_issue": "stop too wide (3.4 ATR)"
+   "direction": "LONG",
+   "score": 63,
+   "plan_issue": "stop too wide (4.9 ATR)"
   }
  ],
  "errors": [],
