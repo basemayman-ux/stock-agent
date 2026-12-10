@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-09T21:51:03+00:00",
- "updated_dubai": "Thu 10 Dec, 01:51",
+ "updated_utc": "2026-12-10T13:01:36+00:00",
+ "updated_dubai": "Thu 10 Dec, 17:01",
  "market": {
-  "phase": "after close",
+  "phase": "pre-market",
   "open": false,
   "session_dubai": "18:30\u201301:00"
  },
@@ -11,24 +11,21 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "Federal Funds Rate today: no new trades from 30 min before until the close",
-    "already had a signal today"
+    "market pre-market",
+    "Core CPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 130.48,
-   "bid": 130.47,
-   "ask": 130.49,
-   "spread": 0.02,
-   "spread_pct": 0.015,
+   "price": 132.62,
+   "bid": 132.57,
+   "ask": 132.67,
+   "spread": 0.1,
+   "spread_pct": 0.075,
    "trend": "DOWN",
-   "vwap": 131.91,
-   "rsi7": 43.0,
-   "atr": 0.714,
-   "day_change": 0.15,
-   "bar_utc": "2026-12-09T20:45:00+00:00",
+   "vwap": 131.89,
+   "rsi7": 77.0,
+   "atr": 0.847,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-09T20:55:00+00:00",
    "spark": [
-    129.96,
-    129.89,
     131.55,
     133.82,
     132.52,
@@ -104,16 +101,36 @@
     129.48,
     129.64,
     130.36,
-    130.09
+    130.09,
+    130.67,
+    132.86
    ],
    "next_earnings": "2027-02-24",
-   "gap_pct": 0.15,
+   "gap_pct": null,
    "long": {
-    "score": 35,
+    "score": 58,
     "parts": {
      "trend": 0,
+     "structure": 15,
+     "sweep": 0,
+     "momentum": 8,
+     "vwap": 15,
+     "volume": 10,
+     "volatility": 5,
+     "session": 5
+    },
+    "notes": [
+     "1h trend DOWN",
+     "broke the last swing high",
+     "volume 5.4\u00d7 normal"
+    ]
+   },
+   "short": {
+    "score": 40,
+    "parts": {
+     "trend": 20,
      "structure": 0,
-     "sweep": 15,
+     "sweep": 0,
      "momentum": 0,
      "vwap": 0,
      "volume": 10,
@@ -122,53 +139,33 @@
     },
     "notes": [
      "1h trend DOWN",
-     "swept 129.77 and reclaimed it",
-     "volume 1.6\u00d7 normal",
+     "volume 5.4\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
-   "short": {
-    "score": 47,
-    "parts": {
-     "trend": 20,
-     "structure": 0,
-     "sweep": 0,
-     "momentum": 7,
-     "vwap": 0,
-     "volume": 10,
-     "volatility": 5,
-     "session": 5
-    },
-    "notes": [
-     "1h trend DOWN",
-     "too far from VWAP (chasing)",
-     "volume 1.6\u00d7 normal"
-    ]
-   },
-   "direction": "SHORT",
-   "score": 47
+   "direction": "LONG",
+   "score": 58,
+   "plan_issue": "stop too wide (4.3 ATR)"
   },
   {
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "Federal Funds Rate today: no new trades from 30 min before until the close"
+    "market pre-market",
+    "Core CPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 256.95,
-   "bid": 256.93,
-   "ask": 256.97,
-   "spread": 0.04,
-   "spread_pct": 0.016,
-   "trend": "NEUTRAL",
-   "vwap": 257.61,
-   "rsi7": 66.0,
-   "atr": 0.843,
-   "day_change": -0.93,
-   "bar_utc": "2026-12-09T20:45:00+00:00",
+   "price": 254.91,
+   "bid": 254.81,
+   "ask": 255.0,
+   "spread": 0.19,
+   "spread_pct": 0.075,
+   "trend": "UP",
+   "vwap": 257.58,
+   "rsi7": 72.0,
+   "atr": 0.86,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-09T20:55:00+00:00",
    "spark": [
-    259.63,
-    259.27,
     260.37,
     259.52,
     259.35,
@@ -244,16 +241,18 @@
     254.68,
     255.4,
     256.56,
-    256.85
+    256.85,
+    256.72,
+    257.52
    ],
    "next_earnings": "2027-02-04",
-   "gap_pct": 0.47,
+   "gap_pct": null,
    "long": {
-    "score": 51,
+    "score": 56,
     "parts": {
-     "trend": 0,
+     "trend": 20,
      "structure": 8,
-     "sweep": 15,
+     "sweep": 0,
      "momentum": 8,
      "vwap": 0,
      "volume": 10,
@@ -261,54 +260,50 @@
      "session": 5
     },
     "notes": [
-     "1h trend NEUTRAL",
-     "swept 255.65 and reclaimed it",
-     "volume 1.7\u00d7 normal"
+     "1h trend UP",
+     "volume 6.3\u00d7 normal"
     ]
    },
    "short": {
-    "score": 36,
+    "score": 43,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
      "momentum": 0,
-     "vwap": 8,
+     "vwap": 15,
      "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
-     "1h trend NEUTRAL",
-     "volume 1.7\u00d7 normal",
+     "1h trend UP",
+     "volume 6.3\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 51,
-   "plan_issue": "stop too wide (3.5 ATR)"
+   "score": 56
   },
   {
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "Federal Funds Rate today: no new trades from 30 min before until the close"
+    "market pre-market",
+    "Core CPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 350.88,
-   "bid": 350.85,
-   "ask": 350.92,
-   "spread": 0.07,
-   "spread_pct": 0.02,
+   "price": 351.84,
+   "bid": 351.68,
+   "ask": 352.0,
+   "spread": 0.32,
+   "spread_pct": 0.091,
    "trend": "DOWN",
-   "vwap": 355.18,
-   "rsi7": 47.0,
-   "atr": 1.374,
-   "day_change": -3.88,
-   "bar_utc": "2026-12-09T20:45:00+00:00",
+   "vwap": 354.71,
+   "rsi7": 33.0,
+   "atr": 1.438,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-09T20:55:00+00:00",
    "spark": [
-    365.6,
-    364.64,
     360.0,
     359.65,
     358.97,
@@ -384,10 +379,12 @@
     348.77,
     348.7,
     350.71,
-    350.51
+    350.51,
+    350.22,
+    349.0
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": -1.25,
+   "gap_pct": null,
    "long": {
     "score": 35,
     "parts": {
@@ -402,18 +399,18 @@
     },
     "notes": [
      "1h trend DOWN",
-     "swept 349.80 and reclaimed it",
-     "volume 2.1\u00d7 normal",
+     "swept 348.33 and reclaimed it",
+     "volume 5.5\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 55,
+    "score": 63,
     "parts": {
      "trend": 20,
      "structure": 8,
      "sweep": 0,
-     "momentum": 7,
+     "momentum": 15,
      "vwap": 0,
      "volume": 10,
      "volatility": 5,
@@ -422,33 +419,32 @@
     "notes": [
      "1h trend DOWN",
      "too far from VWAP (chasing)",
-     "volume 2.1\u00d7 normal"
+     "volume 5.5\u00d7 normal"
     ]
    },
    "direction": "SHORT",
-   "score": 55
+   "score": 63
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "Federal Funds Rate today: no new trades from 30 min before until the close"
+    "market pre-market",
+    "Core CPI m/m released pre-market; waiting until 10:00 ET",
+    "spread too wide (0.14%)"
    ],
-   "price": 456.82,
-   "bid": 456.8,
-   "ask": 456.84,
-   "spread": 0.04,
-   "spread_pct": 0.009,
+   "price": 455.51,
+   "bid": 455.19,
+   "ask": 455.84,
+   "spread": 0.65,
+   "spread_pct": 0.143,
    "trend": "DOWN",
-   "vwap": 459.58,
-   "rsi7": 59.0,
-   "atr": 1.203,
-   "day_change": -4.35,
-   "bar_utc": "2026-12-09T20:45:00+00:00",
+   "vwap": 459.38,
+   "rsi7": 72.0,
+   "atr": 1.249,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-09T20:55:00+00:00",
    "spark": [
-    476.28,
-    477.07,
     466.78,
     465.25,
     464.16,
@@ -524,16 +520,18 @@
     454.84,
     455.3,
     456.61,
-    456.32
+    456.32,
+    457.0,
+    457.71
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": -2.32,
+   "gap_pct": null,
    "long": {
-    "score": 43,
+    "score": 35,
     "parts": {
      "trend": 0,
-     "structure": 0,
-     "sweep": 15,
+     "structure": 7,
+     "sweep": 0,
      "momentum": 8,
      "vwap": 0,
      "volume": 10,
@@ -542,53 +540,51 @@
     },
     "notes": [
      "1h trend DOWN",
-     "swept 453.82 and reclaimed it",
-     "volume 1.7\u00d7 normal",
-     "last bar not in trade direction"
+     "broke the last swing high",
+     "volume 6.4\u00d7 normal"
     ]
    },
    "short": {
-    "score": 48,
+    "score": 56,
     "parts": {
      "trend": 20,
      "structure": 8,
      "sweep": 0,
      "momentum": 0,
-     "vwap": 0,
+     "vwap": 8,
      "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend DOWN",
-     "too far from VWAP (chasing)",
-     "volume 1.7\u00d7 normal"
+     "volume 6.4\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "SHORT",
-   "score": 48
+   "score": 56,
+   "plan_issue": "stop too wide (4.2 ATR)"
   },
   {
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "Federal Funds Rate today: no new trades from 30 min before until the close"
+    "market pre-market",
+    "Core CPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 649.54,
-   "bid": 649.43,
-   "ask": 649.65,
-   "spread": 0.22,
-   "spread_pct": 0.034,
+   "price": 658.3,
+   "bid": 658.0,
+   "ask": 658.6,
+   "spread": 0.6,
+   "spread_pct": 0.091,
    "trend": "UP",
    "vwap": 650.34,
-   "rsi7": 65.0,
-   "atr": 2.288,
-   "day_change": -1.74,
-   "bar_utc": "2026-12-09T20:45:00+00:00",
+   "rsi7": 73.0,
+   "atr": 2.291,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-09T20:55:00+00:00",
    "spark": [
-    660.38,
-    660.38,
     659.16,
     657.16,
     659.05,
@@ -664,56 +660,59 @@
     644.0,
     645.48,
     647.95,
-    648.87
+    648.87,
+    649.25,
+    650.85
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": 0.14,
+   "gap_pct": null,
    "long": {
-    "score": 47,
+    "score": 78,
     "parts": {
      "trend": 20,
-     "structure": 8,
+     "structure": 15,
      "sweep": 0,
      "momentum": 8,
-     "vwap": 0,
-     "volume": 6,
-     "volatility": 0,
+     "vwap": 15,
+     "volume": 10,
+     "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.5\u00d7 normal"
+     "broke the last swing high",
+     "volume 6.2\u00d7 normal"
     ]
    },
    "short": {
-    "score": 26,
+    "score": 20,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 0,
      "momentum": 0,
-     "vwap": 15,
-     "volume": 6,
-     "volatility": 0,
+     "vwap": 0,
+     "volume": 10,
+     "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.5\u00d7 normal",
+     "volume 6.2\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 47,
-   "plan_issue": "stop too wide (3.6 ATR)"
+   "score": 78,
+   "plan_issue": "stop too wide (6.8 ATR)"
   }
  ],
  "errors": [],
  "autotrade": {
   "mode": "demo",
   "open": [],
-  "today_trades": 1,
-  "today_r": -0.01,
+  "today_trades": 0,
+  "today_r": 0,
   "total_trades": 48,
   "total_r": 0.28
  },
@@ -990,7 +989,7 @@
   }
  ],
  "news": {
-  "macro_now": "Federal Funds Rate today: no new trades from 30 min before until the close",
+  "macro_now": "Core CPI m/m released pre-market; waiting until 10:00 ET",
   "upcoming": [
    {
     "title": "Core CPI m/m",
