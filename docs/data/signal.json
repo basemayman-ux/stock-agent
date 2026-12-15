@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-15T14:21:08+00:00",
- "updated_dubai": "Tue 15 Dec, 18:21",
+ "updated_utc": "2026-12-15T14:31:28+00:00",
+ "updated_dubai": "Tue 15 Dec, 18:31",
  "market": {
-  "phase": "pre-market",
-  "open": false,
+  "phase": "open",
+  "open": true,
   "session_dubai": "18:30\u201301:00"
  },
  "stocks": [
@@ -11,14 +11,15 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core PPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 123.98,
-   "bid": 123.95,
-   "ask": 124.02,
-   "spread": 0.07,
-   "spread_pct": 0.056,
+   "price": 122.9,
+   "bid": 122.89,
+   "ask": 122.91,
+   "spread": 0.02,
+   "spread_pct": 0.016,
    "trend": "DOWN",
    "vwap": 126.59,
    "rsi7": 8.0,
@@ -146,18 +147,19 @@
    },
    "direction": "SHORT",
    "score": 62,
-   "plan_issue": "stop too wide (4.2 ATR)"
+   "plan_issue": "stop too wide (7.0 ATR)"
   },
   {
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core PPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 258.08,
-   "bid": 258.02,
-   "ask": 258.15,
+   "price": 257.62,
+   "bid": 257.56,
+   "ask": 257.69,
    "spread": 0.13,
    "spread_pct": 0.05,
    "trend": "DOWN",
@@ -290,14 +292,15 @@
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core PPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 374.31,
-   "bid": 374.15,
-   "ask": 374.47,
-   "spread": 0.32,
-   "spread_pct": 0.085,
+   "price": 371.36,
+   "bid": 371.22,
+   "ask": 371.5,
+   "spread": 0.28,
+   "spread_pct": 0.075,
    "trend": "DOWN",
    "vwap": 364.77,
    "rsi7": 32.0,
@@ -429,14 +432,15 @@
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core PPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 435.52,
-   "bid": 435.4,
-   "ask": 435.64,
-   "spread": 0.24,
-   "spread_pct": 0.055,
+   "price": 434.56,
+   "bid": 434.42,
+   "ask": 434.7,
+   "spread": 0.28,
+   "spread_pct": 0.064,
    "trend": "DOWN",
    "vwap": 434.25,
    "rsi7": 32.0,
@@ -568,15 +572,15 @@
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
-    "Core PPI m/m released pre-market; waiting until 10:00 ET",
-    "spread too wide (0.26%)"
+    "first 15 min of the session",
+    "price data 1051 min old",
+    "Core PPI m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 672.01,
-   "bid": 671.15,
-   "ask": 672.87,
-   "spread": 1.72,
-   "spread_pct": 0.256,
+   "price": 672.32,
+   "bid": 672.03,
+   "ask": 672.61,
+   "spread": 0.58,
+   "spread_pct": 0.086,
    "trend": "UP",
    "vwap": 671.99,
    "rsi7": 35.0,
@@ -704,7 +708,7 @@
    },
    "direction": "SHORT",
    "score": 50,
-   "plan_issue": "stop too wide (9.8 ATR)"
+   "plan_issue": "stop too wide (3.3 ATR)"
   }
  ],
  "errors": [],
@@ -991,14 +995,6 @@
  "news": {
   "macro_now": "Core PPI m/m released pre-market; waiting until 10:00 ET",
   "upcoming": [
-   {
-    "title": "Core PPI m/m",
-    "dubai": "Tue 17:30"
-   },
-   {
-    "title": "PPI m/m",
-    "dubai": "Tue 17:30"
-   },
    {
     "title": "Core Retail Sales m/m",
     "dubai": "Wed 17:30"
