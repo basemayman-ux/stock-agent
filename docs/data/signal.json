@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-16T14:21:13+00:00",
- "updated_dubai": "Wed 16 Dec, 18:21",
+ "updated_utc": "2026-12-16T14:31:29+00:00",
+ "updated_dubai": "Wed 16 Dec, 18:31",
  "market": {
-  "phase": "pre-market",
-  "open": false,
+  "phase": "open",
+  "open": true,
   "session_dubai": "18:30\u201301:00"
  },
  "stocks": [
@@ -11,14 +11,15 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core Retail Sales m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 122.0,
-   "bid": 121.97,
-   "ask": 122.02,
-   "spread": 0.05,
-   "spread_pct": 0.041,
+   "price": 122.51,
+   "bid": 122.5,
+   "ask": 122.52,
+   "spread": 0.02,
+   "spread_pct": 0.016,
    "trend": "DOWN",
    "vwap": 121.13,
    "rsi7": 22.0,
@@ -151,14 +152,15 @@
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
+    "first 15 min of the session",
+    "price data 1051 min old",
     "Core Retail Sales m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 251.06,
-   "bid": 251.0,
-   "ask": 251.13,
+   "price": 247.5,
+   "bid": 247.44,
+   "ask": 247.57,
    "spread": 0.13,
-   "spread_pct": 0.052,
+   "spread_pct": 0.053,
    "trend": "DOWN",
    "vwap": 254.18,
    "rsi7": 10.0,
@@ -286,21 +288,21 @@
    },
    "direction": "SHORT",
    "score": 62,
-   "plan_issue": "stop too wide (4.3 ATR)"
+   "plan_issue": "stop too wide (10.6 ATR)"
   },
   {
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
-    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET",
-    "spread too wide (0.13%)"
+    "first 15 min of the session",
+    "price data 1051 min old",
+    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 371.75,
-   "bid": 371.5,
-   "ask": 372.0,
-   "spread": 0.5,
-   "spread_pct": 0.134,
+   "price": 365.09,
+   "bid": 364.94,
+   "ask": 365.24,
+   "spread": 0.3,
+   "spread_pct": 0.082,
    "trend": "DOWN",
    "vwap": 370.99,
    "rsi7": 38.0,
@@ -427,20 +429,22 @@
    },
    "direction": "SHORT",
    "score": 58,
-   "plan_issue": "stop too wide (4.5 ATR)"
+   "plan_issue": "stop too wide (3.3 ATR)"
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
-    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET"
+    "first 15 min of the session",
+    "price data 1051 min old",
+    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET",
+    "spread too wide (0.12%)"
    ],
-   "price": 424.23,
-   "bid": 424.03,
-   "ask": 424.42,
-   "spread": 0.39,
-   "spread_pct": 0.092,
+   "price": 423.3,
+   "bid": 423.04,
+   "ask": 423.56,
+   "spread": 0.52,
+   "spread_pct": 0.123,
    "trend": "DOWN",
    "vwap": 426.56,
    "rsi7": 20.0,
@@ -568,21 +572,21 @@
    },
    "direction": "SHORT",
    "score": 62,
-   "plan_issue": "stop too wide (3.7 ATR)"
+   "plan_issue": "stop too wide (4.9 ATR)"
   },
   {
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
-    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET",
-    "spread too wide (0.15%)"
+    "first 15 min of the session",
+    "price data 1051 min old",
+    "Core Retail Sales m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 666.49,
-   "bid": 666.0,
-   "ask": 666.97,
-   "spread": 0.97,
-   "spread_pct": 0.145,
+   "price": 664.28,
+   "bid": 663.89,
+   "ask": 664.67,
+   "spread": 0.78,
+   "spread_pct": 0.117,
    "trend": "UP",
    "vwap": 667.82,
    "rsi7": 12.0,
@@ -710,7 +714,7 @@
    },
    "direction": "SHORT",
    "score": 50,
-   "plan_issue": "stop too wide (5.0 ATR)"
+   "plan_issue": "stop too wide (4.0 ATR)"
   }
  ],
  "errors": [],
@@ -996,16 +1000,7 @@
  ],
  "news": {
   "macro_now": "Core Retail Sales m/m released pre-market; waiting until 10:00 ET",
-  "upcoming": [
-   {
-    "title": "Core Retail Sales m/m",
-    "dubai": "Wed 17:30"
-   },
-   {
-    "title": "Retail Sales m/m",
-    "dubai": "Wed 17:30"
-   }
-  ]
+  "upcoming": []
  },
  "spreads": {
   "NVDA": {
