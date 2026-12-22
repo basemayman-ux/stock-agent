@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T19:11:20+00:00",
- "updated_dubai": "Tue 22 Dec, 23:11",
+ "updated_utc": "2026-12-22T19:20:57+00:00",
+ "updated_dubai": "Tue 22 Dec, 23:20",
  "market": {
   "phase": "open",
   "open": true,
@@ -13,20 +13,18 @@
    "blocks": [
     "4 signals today (daily max)"
    ],
-   "price": 135.45,
-   "bid": 135.45,
-   "ask": 135.46,
-   "spread": 0.01,
-   "spread_pct": 0.007,
+   "price": 135.41,
+   "bid": 135.4,
+   "ask": 135.42,
+   "spread": 0.02,
+   "spread_pct": 0.015,
    "trend": "UP",
    "vwap": 135.24,
-   "rsi7": 69.0,
-   "atr": 0.288,
-   "day_change": -4.2,
-   "bar_utc": "2026-12-22T19:05:00+00:00",
+   "rsi7": 54.0,
+   "atr": 0.274,
+   "day_change": -4.31,
+   "bar_utc": "2026-12-22T19:15:00+00:00",
    "spark": [
-    140.96,
-    141.09,
     140.84,
     140.68,
     140.95,
@@ -102,7 +100,9 @@
     135.52,
     135.5,
     135.44,
-    135.52
+    135.52,
+    135.45,
+    135.36
    ],
    "next_earnings": "2027-02-24",
    "gap_pct": -4.67,
@@ -120,7 +120,8 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal"
+     "volume 0.6\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
@@ -137,8 +138,7 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.6\u00d7 normal"
     ]
    },
    "direction": "LONG",
@@ -150,20 +150,18 @@
    "blocks": [
     "4 signals today (daily max)"
    ],
-   "price": 271.89,
+   "price": 271.9,
    "bid": 271.89,
-   "ask": 271.9,
-   "spread": 0.01,
-   "spread_pct": 0.004,
+   "ask": 271.91,
+   "spread": 0.02,
+   "spread_pct": 0.007,
    "trend": "UP",
-   "vwap": 271.16,
-   "rsi7": 66.0,
-   "atr": 0.321,
-   "day_change": 0.89,
-   "bar_utc": "2026-12-22T19:05:00+00:00",
+   "vwap": 271.17,
+   "rsi7": 56.0,
+   "atr": 0.3,
+   "day_change": 0.83,
+   "bar_utc": "2026-12-22T19:15:00+00:00",
    "spark": [
-    268.92,
-    269.2,
     269.22,
     269.07,
     268.88,
@@ -239,26 +237,28 @@
     271.91,
     271.79,
     271.95,
-    271.97
+    271.97,
+    271.86,
+    271.82
    ],
    "next_earnings": "2027-02-04",
    "gap_pct": 0.42,
    "long": {
-    "score": 45,
+    "score": 60,
     "parts": {
      "trend": 20,
      "structure": 8,
      "sweep": 0,
      "momentum": 7,
-     "vwap": 0,
+     "vwap": 15,
      "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "too far from VWAP (chasing)",
-     "volume 0.7\u00d7 normal"
+     "volume 0.7\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
@@ -275,12 +275,11 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.7\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 45
+   "score": 60
   },
   {
    "sym": "TSLA",
@@ -288,20 +287,18 @@
    "blocks": [
     "4 signals today (daily max)"
    ],
-   "price": 392.52,
-   "bid": 392.5,
-   "ask": 392.55,
-   "spread": 0.05,
-   "spread_pct": 0.013,
+   "price": 392.6,
+   "bid": 392.55,
+   "ask": 392.64,
+   "spread": 0.09,
+   "spread_pct": 0.023,
    "trend": "UP",
-   "vwap": 388.84,
-   "rsi7": 78.0,
-   "atr": 0.719,
-   "day_change": 0.28,
-   "bar_utc": "2026-12-22T19:05:00+00:00",
+   "vwap": 388.91,
+   "rsi7": 73.0,
+   "atr": 0.674,
+   "day_change": 0.25,
+   "bar_utc": "2026-12-22T19:15:00+00:00",
    "spark": [
-    393.56,
-    393.47,
     393.45,
     393.65,
     393.17,
@@ -377,19 +374,21 @@
     391.52,
     392.03,
     392.01,
-    392.55
+    392.55,
+    392.6,
+    392.45
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -1.12,
    "long": {
-    "score": 81,
+    "score": 75,
     "parts": {
      "trend": 20,
      "structure": 15,
      "sweep": 15,
      "momentum": 15,
      "vwap": 0,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
@@ -398,29 +397,29 @@
      "broke the last swing high",
      "swept 391.31 and reclaimed it",
      "too far from VWAP (chasing)",
-     "volume 1.2\u00d7 normal"
+     "volume 0.9\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 16,
+    "score": 10,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 0,
      "momentum": 0,
      "vwap": 0,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.2\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.9\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 81
+   "score": 75
   },
   {
    "sym": "MSFT",
@@ -428,20 +427,18 @@
    "blocks": [
     "4 signals today (daily max)"
    ],
-   "price": 457.76,
-   "bid": 457.72,
+   "price": 457.77,
+   "bid": 457.73,
    "ask": 457.81,
-   "spread": 0.09,
-   "spread_pct": 0.02,
+   "spread": 0.08,
+   "spread_pct": 0.017,
    "trend": "UP",
-   "vwap": 458.33,
-   "rsi7": 46.0,
-   "atr": 0.522,
-   "day_change": -0.23,
-   "bar_utc": "2026-12-22T19:05:00+00:00",
+   "vwap": 458.32,
+   "rsi7": 42.0,
+   "atr": 0.474,
+   "day_change": -0.26,
+   "bar_utc": "2026-12-22T19:15:00+00:00",
    "spark": [
-    459.95,
-    459.54,
     459.62,
     459.27,
     458.91,
@@ -517,7 +514,9 @@
     458.62,
     457.96,
     458.12,
-    457.78
+    457.78,
+    457.69,
+    457.64
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 0.09,
@@ -535,17 +534,17 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal",
+     "volume 0.6\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 33,
+    "score": 47,
     "parts": {
      "trend": 0,
-     "structure": 0,
+     "structure": 7,
      "sweep": 0,
-     "momentum": 8,
+     "momentum": 15,
      "vwap": 15,
      "volume": 0,
      "volatility": 5,
@@ -553,11 +552,12 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 0.7\u00d7 normal"
+     "broke the last swing low",
+     "volume 0.6\u00d7 normal"
     ]
    },
-   "direction": "LONG",
-   "score": 38
+   "direction": "SHORT",
+   "score": 47
   },
   {
    "sym": "META",
@@ -565,20 +565,18 @@
    "blocks": [
     "4 signals today (daily max)"
    ],
-   "price": 733.57,
-   "bid": 733.49,
-   "ask": 733.65,
-   "spread": 0.16,
-   "spread_pct": 0.022,
+   "price": 733.49,
+   "bid": 733.4,
+   "ask": 733.58,
+   "spread": 0.18,
+   "spread_pct": 0.025,
    "trend": "UP",
-   "vwap": 731.09,
-   "rsi7": 44.0,
-   "atr": 1.223,
-   "day_change": 1.53,
-   "bar_utc": "2026-12-22T19:05:00+00:00",
+   "vwap": 731.14,
+   "rsi7": 42.0,
+   "atr": 1.188,
+   "day_change": 1.49,
+   "bar_utc": "2026-12-22T19:15:00+00:00",
    "spark": [
-    723.18,
-    723.01,
     723.44,
     722.82,
     722.53,
@@ -654,48 +652,50 @@
     734.37,
     734.52,
     734.94,
-    733.4
+    733.4,
+    733.76,
+    733.12
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 0.98,
    "long": {
-    "score": 59,
+    "score": 53,
     "parts": {
      "trend": 20,
      "structure": 15,
      "sweep": 0,
      "momentum": 0,
      "vwap": 8,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
      "broke the last swing high",
-     "volume 1.2\u00d7 normal",
+     "volume 0.7\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 32,
+    "score": 26,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
      "momentum": 8,
      "vwap": 0,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.2\u00d7 normal"
+     "volume 0.7\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 59
+   "score": 53
   }
  ],
  "errors": [],
