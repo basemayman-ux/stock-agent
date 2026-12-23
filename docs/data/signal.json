@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-23T00:13:16+00:00",
- "updated_dubai": "Wed 23 Dec, 04:13",
+ "updated_utc": "2026-12-23T13:01:40+00:00",
+ "updated_dubai": "Wed 23 Dec, 17:01",
  "market": {
-  "phase": "after close",
+  "phase": "pre-market",
   "open": false,
   "session_dubai": "18:30\u201301:00"
  },
@@ -11,23 +11,21 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "4 signals today (daily max)"
+    "market pre-market",
+    "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 135.07,
-   "bid": 135.06,
-   "ask": 135.08,
-   "spread": 0.02,
-   "spread_pct": 0.015,
+   "price": 135.61,
+   "bid": 135.56,
+   "ask": 135.65,
+   "spread": 0.09,
+   "spread_pct": 0.066,
    "trend": "UP",
-   "vwap": 135.22,
-   "rsi7": 55.0,
-   "atr": 0.245,
-   "day_change": -4.47,
-   "bar_utc": "2026-12-22T20:45:00+00:00",
+   "vwap": 135.2,
+   "rsi7": 45.0,
+   "atr": 0.276,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-22T20:55:00+00:00",
    "spark": [
-    140.36,
-    141.46,
     134.94,
     135.26,
     135.4,
@@ -103,70 +101,70 @@
     135.08,
     134.8,
     134.86,
-    135.14
+    135.14,
+    134.75,
+    134.9
    ],
    "next_earnings": "2027-02-24",
-   "gap_pct": -4.67,
+   "gap_pct": null,
    "long": {
-    "score": 39,
+    "score": 35,
     "parts": {
      "trend": 20,
      "structure": 0,
      "sweep": 0,
-     "momentum": 8,
-     "vwap": 0,
-     "volume": 6,
-     "volatility": 0,
-     "session": 5
-    },
-    "notes": [
-     "1h trend UP",
-     "volume 1.2\u00d7 normal"
-    ]
-   },
-   "short": {
-    "score": 41,
-    "parts": {
-     "trend": 0,
-     "structure": 15,
-     "sweep": 0,
      "momentum": 0,
-     "vwap": 15,
-     "volume": 6,
+     "vwap": 0,
+     "volume": 10,
      "volatility": 0,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "broke the last swing low",
-     "volume 1.2\u00d7 normal",
+     "volume 3.7\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
+   "short": {
+    "score": 45,
+    "parts": {
+     "trend": 0,
+     "structure": 8,
+     "sweep": 0,
+     "momentum": 7,
+     "vwap": 15,
+     "volume": 10,
+     "volatility": 0,
+     "session": 5
+    },
+    "notes": [
+     "1h trend UP",
+     "volume 3.7\u00d7 normal"
+    ]
+   },
    "direction": "SHORT",
-   "score": 41
+   "score": 45
   },
   {
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "4 signals today (daily max)"
+    "market pre-market",
+    "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET",
+    "spread too wide (0.12%)"
    ],
-   "price": 272.57,
-   "bid": 272.56,
-   "ask": 272.59,
-   "spread": 0.03,
-   "spread_pct": 0.011,
+   "price": 273.82,
+   "bid": 273.65,
+   "ask": 273.99,
+   "spread": 0.34,
+   "spread_pct": 0.124,
    "trend": "UP",
-   "vwap": 271.37,
-   "rsi7": 68.0,
-   "atr": 0.25,
-   "day_change": 1.05,
-   "bar_utc": "2026-12-22T20:45:00+00:00",
+   "vwap": 271.51,
+   "rsi7": 78.0,
+   "atr": 0.258,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-22T20:55:00+00:00",
    "spark": [
-    269.81,
-    269.57,
     271.02,
     270.24,
     270.86,
@@ -242,15 +240,17 @@
     272.19,
     272.36,
     272.26,
-    272.41
+    272.41,
+    272.69,
+    272.75
    ],
    "next_earnings": "2027-02-04",
-   "gap_pct": 0.42,
+   "gap_pct": null,
    "long": {
-    "score": 62,
+    "score": 70,
     "parts": {
      "trend": 20,
-     "structure": 7,
+     "structure": 15,
      "sweep": 0,
      "momentum": 15,
      "vwap": 0,
@@ -262,7 +262,8 @@
      "1h trend UP",
      "broke the last swing high",
      "too far from VWAP (chasing)",
-     "volume 1.8\u00d7 normal"
+     "volume 6.6\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
@@ -279,34 +280,32 @@
     },
     "notes": [
      "1h trend UP",
-     "volume 1.8\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 6.6\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 62
+   "score": 70,
+   "plan_issue": "stop too wide (10.5 ATR)"
   },
   {
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "4 signals today (daily max)"
+    "market pre-market",
+    "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 392.33,
-   "bid": 392.29,
-   "ask": 392.37,
-   "spread": 0.08,
-   "spread_pct": 0.02,
+   "price": 390.57,
+   "bid": 390.5,
+   "ask": 390.65,
+   "spread": 0.15,
+   "spread_pct": 0.038,
    "trend": "UP",
-   "vwap": 389.36,
-   "rsi7": 48.0,
-   "atr": 0.614,
-   "day_change": 0.04,
-   "bar_utc": "2026-12-22T20:45:00+00:00",
+   "vwap": 389.48,
+   "rsi7": 60.0,
+   "atr": 0.636,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-22T20:55:00+00:00",
    "spark": [
-    391.86,
-    391.47,
     386.32,
     387.02,
     389.25,
@@ -382,71 +381,70 @@
     391.59,
     392.06,
     392.41,
-    391.64
+    391.64,
+    391.81,
+    392.27
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": -1.12,
+   "gap_pct": null,
    "long": {
-    "score": 53,
+    "score": 42,
     "parts": {
      "trend": 20,
      "structure": 0,
-     "sweep": 15,
+     "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 6,
+     "volume": 10,
      "volatility": 0,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "swept 391.31 and reclaimed it",
      "too far from VWAP (chasing)",
-     "volume 1.2\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 3.3\u00d7 normal"
     ]
    },
    "short": {
-    "score": 19,
+    "score": 15,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 0,
-     "momentum": 8,
+     "momentum": 0,
      "vwap": 0,
-     "volume": 6,
+     "volume": 10,
      "volatility": 0,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.2\u00d7 normal"
+     "volume 3.3\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 53
+   "score": 42
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "4 signals today (daily max)"
+    "market pre-market",
+    "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET"
    ],
-   "price": 457.67,
-   "bid": 457.63,
-   "ask": 457.71,
-   "spread": 0.08,
-   "spread_pct": 0.017,
+   "price": 459.19,
+   "bid": 458.99,
+   "ask": 459.38,
+   "spread": 0.39,
+   "spread_pct": 0.085,
    "trend": "UP",
-   "vwap": 458.12,
-   "rsi7": 57.0,
-   "atr": 0.389,
-   "day_change": -0.3,
-   "bar_utc": "2026-12-22T20:45:00+00:00",
+   "vwap": 458.14,
+   "rsi7": 80.0,
+   "atr": 0.443,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-22T20:55:00+00:00",
    "spark": [
-    458.73,
-    458.83,
     457.09,
     457.36,
     460.59,
@@ -522,69 +520,72 @@
     457.14,
     457.52,
     457.58,
-    457.44
+    457.44,
+    458.22,
+    458.63
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": 0.09,
+   "gap_pct": null,
    "long": {
-    "score": 39,
+    "score": 65,
     "parts": {
      "trend": 20,
-     "structure": 0,
+     "structure": 7,
      "sweep": 0,
      "momentum": 8,
-     "vwap": 0,
-     "volume": 6,
+     "vwap": 15,
+     "volume": 10,
      "volatility": 0,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.2\u00d7 normal",
-     "last bar not in trade direction"
+     "broke the last swing high",
+     "volume 7.5\u00d7 normal"
     ]
    },
    "short": {
-    "score": 19,
+    "score": 15,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 0,
      "momentum": 0,
-     "vwap": 8,
-     "volume": 6,
+     "vwap": 0,
+     "volume": 10,
      "volatility": 0,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.2\u00d7 normal"
+     "volume 7.5\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 39
+   "score": 65,
+   "plan_issue": "stop too wide (7.0 ATR)"
   },
   {
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "last 15 min of the session",
-    "4 signals today (daily max)"
+    "market pre-market",
+    "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET",
+    "spread too wide (0.13%)"
    ],
-   "price": 731.12,
-   "bid": 730.92,
-   "ask": 731.31,
-   "spread": 0.39,
-   "spread_pct": 0.053,
+   "price": 734.09,
+   "bid": 733.6,
+   "ask": 734.57,
+   "spread": 0.97,
+   "spread_pct": 0.132,
    "trend": "UP",
-   "vwap": 731.32,
-   "rsi7": 38.0,
-   "atr": 1.066,
-   "day_change": 1.22,
-   "bar_utc": "2026-12-22T20:45:00+00:00",
+   "vwap": 731.34,
+   "rsi7": 52.0,
+   "atr": 1.205,
+   "day_change": 0.0,
+   "bar_utc": "2026-12-22T20:55:00+00:00",
    "spark": [
-    723.9,
-    722.33,
     726.69,
     725.79,
     727.27,
@@ -660,56 +661,59 @@
     731.79,
     731.8,
     732.12,
-    731.11
+    731.11,
+    730.81,
+    731.84
    ],
    "next_earnings": "2027-01-27",
-   "gap_pct": 0.98,
+   "gap_pct": null,
    "long": {
-    "score": 51,
+    "score": 70,
     "parts": {
      "trend": 20,
      "structure": 0,
      "sweep": 15,
      "momentum": 0,
-     "vwap": 0,
-     "volume": 6,
+     "vwap": 15,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "swept 730.66 and reclaimed it",
-     "volume 1.1\u00d7 normal",
-     "last bar not in trade direction"
+     "swept 730.30 and reclaimed it",
+     "volume 4.7\u00d7 normal"
     ]
    },
    "short": {
-    "score": 47,
+    "score": 28,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
-     "momentum": 8,
-     "vwap": 15,
-     "volume": 6,
+     "momentum": 0,
+     "vwap": 0,
+     "volume": 10,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend UP",
-     "volume 1.1\u00d7 normal"
+     "volume 4.7\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 51
+   "score": 70,
+   "plan_issue": "stop too wide (6.4 ATR)"
   }
  ],
  "errors": [],
  "autotrade": {
   "mode": "demo",
   "open": [],
-  "today_trades": 4,
-  "today_r": 0.8,
+  "today_trades": 0,
+  "today_r": 0,
   "total_trades": 68,
   "total_r": 10.87
  },
@@ -986,7 +990,7 @@
   }
  ],
  "news": {
-  "macro_now": null,
+  "macro_now": "Core PCE Price Index m/m released pre-market; waiting until 10:00 ET",
   "upcoming": [
    {
     "title": "Core PCE Price Index m/m",
