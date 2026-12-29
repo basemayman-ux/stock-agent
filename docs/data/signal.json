@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-29T14:21:07+00:00",
- "updated_dubai": "Tue 29 Dec, 18:21",
+ "updated_utc": "2026-12-29T14:31:34+00:00",
+ "updated_dubai": "Tue 29 Dec, 18:31",
  "market": {
-  "phase": "pre-market",
-  "open": false,
+  "phase": "open",
+  "open": true,
   "session_dubai": "18:30\u201301:00"
  },
  "stocks": [
@@ -11,13 +11,14 @@
    "sym": "NVDA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market"
+    "first 15 min of the session",
+    "price data 1052 min old"
    ],
-   "price": 141.92,
-   "bid": 141.87,
-   "ask": 141.96,
-   "spread": 0.09,
-   "spread_pct": 0.063,
+   "price": 142.55,
+   "bid": 142.54,
+   "ask": 142.56,
+   "spread": 0.02,
+   "spread_pct": 0.014,
    "trend": "UP",
    "vwap": 140.41,
    "rsi7": 52.0,
@@ -143,19 +144,21 @@
     ]
    },
    "direction": "LONG",
-   "score": 63
+   "score": 63,
+   "plan_issue": "stop too wide (4.0 ATR)"
   },
   {
    "sym": "AMZN",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market"
+    "first 15 min of the session",
+    "price data 1052 min old"
    ],
-   "price": 273.18,
-   "bid": 273.15,
-   "ask": 273.21,
-   "spread": 0.06,
-   "spread_pct": 0.022,
+   "price": 273.8,
+   "bid": 273.76,
+   "ask": 273.84,
+   "spread": 0.08,
+   "spread_pct": 0.029,
    "trend": "UP",
    "vwap": 273.66,
    "rsi7": 47.0,
@@ -287,13 +290,14 @@
    "sym": "TSLA",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market"
+    "first 15 min of the session",
+    "price data 1052 min old"
    ],
-   "price": 384.39,
-   "bid": 384.29,
-   "ask": 384.5,
-   "spread": 0.21,
-   "spread_pct": 0.055,
+   "price": 387.27,
+   "bid": 387.12,
+   "ask": 387.43,
+   "spread": 0.31,
+   "spread_pct": 0.08,
    "trend": "NEUTRAL",
    "vwap": 383.31,
    "rsi7": 67.0,
@@ -420,20 +424,21 @@
     ]
    },
    "direction": "LONG",
-   "score": 45
+   "score": 45,
+   "plan_issue": "stop too wide (5.9 ATR)"
   },
   {
    "sym": "MSFT",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market",
-    "spread too wide (0.17%)"
+    "first 15 min of the session",
+    "price data 1052 min old"
    ],
-   "price": 464.96,
-   "bid": 464.56,
-   "ask": 465.36,
-   "spread": 0.8,
-   "spread_pct": 0.172,
+   "price": 464.5,
+   "bid": 464.39,
+   "ask": 464.6,
+   "spread": 0.21,
+   "spread_pct": 0.045,
    "trend": "UP",
    "vwap": 464.39,
    "rsi7": 13.0,
@@ -560,19 +565,20 @@
    },
    "direction": "SHORT",
    "score": 60,
-   "plan_issue": "stop too wide (17.9 ATR)"
+   "plan_issue": "stop too wide (4.7 ATR)"
   },
   {
    "sym": "META",
    "status": "NO TRADE",
    "blocks": [
-    "market pre-market"
+    "first 15 min of the session",
+    "price data 1052 min old"
    ],
-   "price": 726.77,
-   "bid": 726.54,
-   "ask": 727.0,
-   "spread": 0.46,
-   "spread_pct": 0.063,
+   "price": 723.88,
+   "bid": 723.75,
+   "ask": 724.0,
+   "spread": 0.25,
+   "spread_pct": 0.035,
    "trend": "UP",
    "vwap": 728.0,
    "rsi7": 50.0,
@@ -698,8 +704,7 @@
     ]
    },
    "direction": "LONG",
-   "score": 50,
-   "plan_issue": "stop too wide (4.6 ATR)"
+   "score": 50
   }
  ],
  "errors": [],
