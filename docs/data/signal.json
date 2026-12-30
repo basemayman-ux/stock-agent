@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30T19:51:04+00:00",
- "updated_dubai": "Wed 30 Dec, 23:51",
+ "updated_utc": "2026-12-30T20:01:31+00:00",
+ "updated_dubai": "Thu 31 Dec, 00:01",
  "market": {
   "phase": "open",
   "open": true,
@@ -13,20 +13,18 @@
    "blocks": [
     "FOMC Meeting Minutes today: no new trades from 30 min before until the close"
    ],
-   "price": 135.94,
-   "bid": 135.93,
-   "ask": 135.94,
+   "price": 135.97,
+   "bid": 135.96,
+   "ask": 135.97,
    "spread": 0.01,
    "spread_pct": 0.007,
    "trend": "NEUTRAL",
-   "vwap": 137.25,
-   "rsi7": 54.0,
-   "atr": 0.274,
-   "day_change": -2.94,
-   "bar_utc": "2026-12-30T19:45:00+00:00",
+   "vwap": 137.22,
+   "rsi7": 57.0,
+   "atr": 0.264,
+   "day_change": -2.9,
+   "bar_utc": "2026-12-30T19:55:00+00:00",
    "spark": [
-    139.89,
-    139.73,
     139.76,
     139.86,
     139.79,
@@ -102,50 +100,52 @@
     135.52,
     135.34,
     135.8,
-    135.97
+    135.97,
+    136.03,
+    136.03
    ],
    "next_earnings": "2027-02-24",
    "gap_pct": 0.07,
    "long": {
-    "score": 39,
+    "score": 33,
     "parts": {
      "trend": 0,
      "structure": 0,
      "sweep": 15,
      "momentum": 8,
      "vwap": 0,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
-     "swept 135.80 and reclaimed it",
-     "volume 1.2\u00d7 normal"
+     "swept 135.38 and reclaimed it",
+     "volume 0.9\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 38,
+    "score": 25,
     "parts": {
      "trend": 0,
-     "structure": 15,
+     "structure": 8,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 6,
+     "volume": 0,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
-     "broke the last swing low",
      "too far from VWAP (chasing)",
-     "volume 1.2\u00d7 normal",
+     "volume 0.9\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 39
+   "score": 33
   },
   {
    "sym": "AMZN",
@@ -153,20 +153,18 @@
    "blocks": [
     "FOMC Meeting Minutes today: no new trades from 30 min before until the close"
    ],
-   "price": 270.75,
-   "bid": 270.73,
+   "price": 270.73,
+   "bid": 270.7,
    "ask": 270.76,
-   "spread": 0.03,
-   "spread_pct": 0.011,
+   "spread": 0.06,
+   "spread_pct": 0.022,
    "trend": "UP",
-   "vwap": 272.83,
-   "rsi7": 49.0,
-   "atr": 0.353,
-   "day_change": -1.18,
-   "bar_utc": "2026-12-30T19:45:00+00:00",
+   "vwap": 272.8,
+   "rsi7": 50.0,
+   "atr": 0.331,
+   "day_change": -1.17,
+   "bar_utc": "2026-12-30T19:55:00+00:00",
    "spark": [
-    273.56,
-    273.36,
     273.53,
     273.58,
     273.59,
@@ -242,17 +240,19 @@
     270.47,
     270.21,
     270.71,
-    270.75
+    270.75,
+    270.84,
+    270.78
    ],
    "next_earnings": "2027-02-04",
    "gap_pct": 0.12,
    "long": {
-    "score": 45,
+    "score": 53,
     "parts": {
      "trend": 20,
      "structure": 0,
      "sweep": 15,
-     "momentum": 0,
+     "momentum": 8,
      "vwap": 0,
      "volume": 0,
      "volatility": 5,
@@ -260,15 +260,16 @@
     },
     "notes": [
      "1h trend UP",
-     "swept 270.70 and reclaimed it",
-     "volume 0.9\u00d7 normal"
+     "swept 270.24 and reclaimed it",
+     "volume 0.7\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 24,
+    "score": 17,
     "parts": {
      "trend": 0,
-     "structure": 7,
+     "structure": 0,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
@@ -278,14 +279,12 @@
     },
     "notes": [
      "1h trend UP",
-     "broke the last swing low",
      "too far from VWAP (chasing)",
-     "volume 0.9\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.7\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 45
+   "score": 53
   },
   {
    "sym": "TSLA",
@@ -293,20 +292,18 @@
    "blocks": [
     "FOMC Meeting Minutes today: no new trades from 30 min before until the close"
    ],
-   "price": 384.1,
-   "bid": 384.05,
-   "ask": 384.14,
-   "spread": 0.09,
-   "spread_pct": 0.023,
+   "price": 384.69,
+   "bid": 384.61,
+   "ask": 384.76,
+   "spread": 0.15,
+   "spread_pct": 0.039,
    "trend": "NEUTRAL",
-   "vwap": 385.81,
-   "rsi7": 61.0,
-   "atr": 0.646,
-   "day_change": -0.07,
-   "bar_utc": "2026-12-30T19:45:00+00:00",
+   "vwap": 385.77,
+   "rsi7": 75.0,
+   "atr": 0.679,
+   "day_change": 0.22,
+   "bar_utc": "2026-12-30T19:55:00+00:00",
    "spark": [
-    383.65,
-    383.42,
     383.6,
     383.61,
     383.42,
@@ -382,49 +379,52 @@
     382.83,
     382.76,
     383.75,
-    383.82
+    383.82,
+    384.78,
+    384.95
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": 0.99,
    "long": {
-    "score": 34,
+    "score": 50,
     "parts": {
      "trend": 0,
-     "structure": 0,
+     "structure": 7,
      "sweep": 15,
      "momentum": 8,
      "vwap": 0,
-     "volume": 6,
-     "volatility": 0,
+     "volume": 10,
+     "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
+     "broke the last swing high",
      "swept 382.88 and reclaimed it",
-     "volume 1.3\u00d7 normal"
+     "volume 1.6\u00d7 normal"
     ]
    },
    "short": {
-    "score": 19,
+    "score": 36,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
      "momentum": 0,
-     "vwap": 0,
-     "volume": 6,
-     "volatility": 0,
+     "vwap": 8,
+     "volume": 10,
+     "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
-     "too far from VWAP (chasing)",
-     "volume 1.3\u00d7 normal",
+     "volume 1.6\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "direction": "LONG",
-   "score": 34
+   "score": 50,
+   "plan_issue": "stop too wide (3.7 ATR)"
   },
   {
    "sym": "MSFT",
@@ -432,20 +432,18 @@
    "blocks": [
     "FOMC Meeting Minutes today: no new trades from 30 min before until the close"
    ],
-   "price": 459.26,
-   "bid": 459.23,
-   "ask": 459.3,
-   "spread": 0.07,
-   "spread_pct": 0.015,
+   "price": 459.42,
+   "bid": 459.35,
+   "ask": 459.48,
+   "spread": 0.13,
+   "spread_pct": 0.028,
    "trend": "UP",
-   "vwap": 462.33,
-   "rsi7": 51.0,
-   "atr": 0.579,
-   "day_change": -0.55,
-   "bar_utc": "2026-12-30T19:45:00+00:00",
+   "vwap": 462.26,
+   "rsi7": 57.0,
+   "atr": 0.581,
+   "day_change": -0.48,
+   "bar_utc": "2026-12-30T19:55:00+00:00",
    "spark": [
-    461.05,
-    461.04,
     461.2,
     461.31,
     461.56,
@@ -521,7 +519,9 @@
     458.45,
     458.13,
     458.89,
-    459.22
+    459.22,
+    459.66,
+    459.55
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -0.28,
@@ -539,15 +539,16 @@
     },
     "notes": [
      "1h trend UP",
-     "swept 458.86 and reclaimed it",
-     "volume 0.7\u00d7 normal"
+     "swept 459.33 and reclaimed it",
+     "volume 0.9\u00d7 normal",
+     "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 32,
+    "score": 25,
     "parts": {
      "trend": 0,
-     "structure": 15,
+     "structure": 8,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
@@ -557,14 +558,13 @@
     },
     "notes": [
      "1h trend UP",
-     "broke the last swing low",
      "too far from VWAP (chasing)",
-     "volume 0.7\u00d7 normal",
-     "last bar not in trade direction"
+     "volume 0.9\u00d7 normal"
     ]
    },
    "direction": "LONG",
-   "score": 53
+   "score": 53,
+   "plan_issue": "stop too wide (3.0 ATR)"
   },
   {
    "sym": "META",
@@ -572,20 +572,18 @@
    "blocks": [
     "FOMC Meeting Minutes today: no new trades from 30 min before until the close"
    ],
-   "price": 700.71,
-   "bid": 700.64,
-   "ask": 700.78,
-   "spread": 0.14,
-   "spread_pct": 0.02,
+   "price": 700.86,
+   "bid": 700.77,
+   "ask": 700.95,
+   "spread": 0.18,
+   "spread_pct": 0.026,
    "trend": "NEUTRAL",
-   "vwap": 708.22,
-   "rsi7": 32.0,
-   "atr": 0.936,
-   "day_change": -3.01,
-   "bar_utc": "2026-12-30T19:45:00+00:00",
+   "vwap": 707.96,
+   "rsi7": 51.0,
+   "atr": 1.015,
+   "day_change": -2.87,
+   "bar_utc": "2026-12-30T19:55:00+00:00",
    "spark": [
-    721.69,
-    721.51,
     722.1,
     721.76,
     721.72,
@@ -661,48 +659,51 @@
     700.23,
     700.08,
     700.75,
-    700.16
+    700.16,
+    701.57,
+    701.18
    ],
    "next_earnings": "2027-01-27",
    "gap_pct": -0.13,
    "long": {
-    "score": 20,
+    "score": 39,
     "parts": {
      "trend": 0,
      "structure": 0,
-     "sweep": 0,
-     "momentum": 0,
+     "sweep": 15,
+     "momentum": 8,
      "vwap": 0,
-     "volume": 10,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
-     "volume 1.9\u00d7 normal",
+     "swept 699.62 and reclaimed it",
+     "volume 1.3\u00d7 normal",
      "last bar not in trade direction"
     ]
    },
    "short": {
-    "score": 35,
+    "score": 31,
     "parts": {
      "trend": 0,
      "structure": 8,
      "sweep": 0,
      "momentum": 7,
      "vwap": 0,
-     "volume": 10,
+     "volume": 6,
      "volatility": 5,
      "session": 5
     },
     "notes": [
      "1h trend NEUTRAL",
      "too far from VWAP (chasing)",
-     "volume 1.9\u00d7 normal"
+     "volume 1.3\u00d7 normal"
     ]
    },
-   "direction": "SHORT",
-   "score": 35
+   "direction": "LONG",
+   "score": 39
   }
  ],
  "errors": [],
@@ -988,12 +989,7 @@
  ],
  "news": {
   "macro_now": "FOMC Meeting Minutes today: no new trades from 30 min before until the close",
-  "upcoming": [
-   {
-    "title": "FOMC Meeting Minutes",
-    "dubai": "Wed 23:00"
-   }
-  ]
+  "upcoming": []
  },
  "spreads": {
   "NVDA": {
